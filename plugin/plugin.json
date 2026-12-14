@@ -1,0 +1,12 @@
+{
+  "name": "editor-os",
+  "displayName": "Editor OS Studio",
+  "description": "Turn raw jumpcut talking-head footage into finished vertical ads with presenter replacement, motion graphics, and conversational re-edits.",
+  "version": "0.2.0",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Build a rough cut and swap the presenter for this raw video",
+    "Adjust the rough-cut pacing or change a graphic headline",
+    "Re-edit slot 2 or regenerate the presenter look"
+  ]
+}
